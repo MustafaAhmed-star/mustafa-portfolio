@@ -1,0 +1,8 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "mVvvkhrfHDmiV65bQzrkC"
+uri = "file://artifacts/portfolio/public/avatar.png"
+type = "image"
+title = "Pixel art developer portrait"
